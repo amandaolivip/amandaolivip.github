@@ -5,14 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Site pessoal de Amanda Oliveira. Tecnologia, projetos, música, cultura e outros interesses.">
+    <meta
+        name="description"
+        id="meta-description"
+        content="Site pessoal de Amanda Oliveira. Tecnologia, projetos, música, cultura e outros interesses."
+    >
 
     <link rel="stylesheet" href="styles.css">
 
     <!-- EmailJS -->
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
-    <title>Portfólio de Amanda Oliveira | Site Pessoal</title>
+    <title id="page-title">Portfólio de Amanda Oliveira | Site Pessoal</title>
 </head>
 
 <body>
@@ -22,22 +26,46 @@
 
         <div class="header-inner">
 
-            <a href="#inicio" class="site-logo">
-                Meu Site <span>♡</span>
-            </a>
+        <a href="#inicio" class="site-logo">
+    <span data-i18n="siteName">Meu Site</span>
+    <span>♡</span>
+</a>
 
-            <p class="site-subtitle">
+            <p class="site-subtitle" data-i18n="subtitle">
                 Um pequeno espaço na internet
             </p>
 
-            <nav class="main-nav" aria-label="Navegação principal">
+            <nav class="main-nav" aria-label="Navegação principal" data-i18n-aria="navLabel">
                 <ul>
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#projetos">Projetos</a></li>
-                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#inicio" data-i18n="navHome">Início</a></li>
+                    <li><a href="#sobre" data-i18n="navAbout">Sobre</a></li>
+                    <li><a href="#projetos" data-i18n="navProjects">Projetos</a></li>
+                    <li><a href="#contato" data-i18n="navContact">Contato</a></li>
                 </ul>
             </nav>
+
+            <!-- SELETOR DE IDIOMA -->
+            <div class="language-selector" aria-label="Selecionar idioma" data-i18n-aria="languageLabel">
+                <button
+                    type="button"
+                    class="language-button active"
+                    data-language="pt-BR"
+                    aria-pressed="true"
+                >
+                    PT
+                </button>
+
+                <span aria-hidden="true">|</span>
+
+                <button
+                    type="button"
+                    class="language-button"
+                    data-language="en"
+                    aria-pressed="false"
+                >
+                    EN
+                </button>
+            </div>
 
         </div>
 
@@ -47,23 +75,21 @@
     <!-- ÁREA PRINCIPAL -->
     <main class="site-layout">
 
-        <!-- COLUNA DE CONTEÚDO -->
         <div class="content-column">
-
 
             <!-- HOME -->
             <section id="inicio" class="panel home-section">
 
                 <div class="panel-heading">
-                    <span>✧ BEM-VINDO ✧</span>
+                    <span data-i18n="welcomeHeading">✧ BEM-VINDO ✧</span>
                     <span class="panel-decoration">★</span>
                 </div>
 
                 <div class="home-content">
 
-                    <h1>Olá, visitante! ♡</h1>
+                    <h1 data-i18n="greeting">Olá, visitante! ♡</h1>
 
-                    <h2>Bem-vindo(a) ao meu site!</h2>
+                    <h2 data-i18n="welcomeTitle">Bem-vindo(a) ao meu site!</h2>
 
                     <div class="decoration">
                         ──── ୨୧ ────
@@ -72,34 +98,40 @@
                     <img
                         src="https://giffiles.alphacoders.com/171/171474.gif"
                         alt="Animação de Serial Experiments Lain"
+                        data-i18n-alt="lainAlt"
                         class="lain-gifs"
                     >
 
-                    <p>
+                    <p data-i18n="homeParagraph1">
                         Oi! Eu me chamo Amanda e sou estudante de
                         Análise e Desenvolvimento de Sistemas na
                         Universidade de Fortaleza (UNIFOR).
                     </p>
 
-                    <p>
+                    <p data-i18n="homeParagraph2">
                         Este é meu pequeno espaço na internet, onde
                         compartilho um pouco sobre mim, meus projetos
                         e algumas das coisas que fazem parte dos meus
                         interesses.
                     </p>
 
-                    <p>
+                    <p data-i18n="homeParagraph3">
                         Fique à vontade para explorar!
                     </p>
 
                     <div class="home-links">
-                        <a href="#sobre">Conheça um pouco sobre mim →</a>
-                        <a href="#projetos">Veja meus projetos →</a>
+                        <a href="#sobre" data-i18n="homeLinkAbout">
+                            Conheça um pouco sobre mim →
+                        </a>
+
+                        <a href="#projetos" data-i18n="homeLinkProjects">
+                            Veja meus projetos →
+                        </a>
                     </div>
 
                 </div>
 
-                <div class="panel-footer">
+                <div class="panel-footer" data-i18n="homeFooter">
                     Obrigada por visitar! ♡
                 </div>
 
@@ -110,13 +142,13 @@
             <section id="sobre" class="panel">
 
                 <div class="panel-heading">
-                    <span>✧ SOBRE MIM ✧</span>
+                    <span data-i18n="aboutHeading">✧ SOBRE MIM ✧</span>
                     <span class="panel-decoration">♡</span>
                 </div>
 
                 <div class="panel-content">
 
-                    <h2>Sobre mim</h2>
+                    <h2 data-i18n="aboutTitle">Sobre mim</h2>
 
                     <div class="decoration">
                         ──── ୨୧ ────
@@ -125,16 +157,17 @@
                     <img
                         src="https://giffiles.alphacoders.com/171/171296.gif"
                         alt="Animação de Serial Experiments Lain"
+                        data-i18n-alt="lainAlt"
                         class="lain-gifs"
                     >
 
-                    <p>
+                    <p data-i18n="aboutParagraph1">
                         Meu nome é Amanda Oliveira e sou estudante de
                         Análise e Desenvolvimento de Sistemas na
                         Universidade de Fortaleza (UNIFOR).
                     </p>
 
-                    <p>
+                    <p data-i18n="aboutParagraph2">
                         Atualmente, estou desenvolvendo meus
                         conhecimentos em Desenvolvimento Web, com
                         foco em HTML, CSS e JavaScript, além de
@@ -142,34 +175,24 @@
                         Internet das Coisas (IoT).
                     </p>
 
-                    <p>
+                    <p data-i18n="aboutParagraph3">
                         Tenho interesse em explorar a tecnologia por
                         meio de projetos que envolvam pensamento
                         lógico, criatividade e resolução de problemas.
                     </p>
 
-                    <h3>Tecnologias & Ferramentas</h3>
+                    <h3 data-i18n="skillsTitle">Tecnologias & Ferramentas</h3>
 
-                    <p class="section-description">
+                    <p class="section-description" data-i18n="skillsDescription">
                         Algumas das tecnologias e ferramentas que
                         fazem parte dos meus estudos:
                     </p>
 
                     <div class="skills-list">
 
-                        <img
-                            src="html5.svg"
-                            alt="HTML5"
-                            title="HTML5"
-                            class="skill-icon"
-                        >
+                        <img src="html5.svg" alt="HTML5" title="HTML5" class="skill-icon">
 
-                        <img
-                            src="css3.svg"
-                            alt="CSS3"
-                            title="CSS3"
-                            class="skill-icon"
-                        >
+                        <img src="css3.svg" alt="CSS3" title="CSS3" class="skill-icon">
 
                         <img
                             src="https://cdn.simpleicons.org/javascript/5E3023"
@@ -192,12 +215,7 @@
                             class="skill-icon"
                         >
 
-                        <img
-                            src="vscode.svg"
-                            alt="Visual Studio Code"
-                            title="Visual Studio Code"
-                            class="skill-icon"
-                        >
+                        <img src="vscode.svg" alt="Visual Studio Code" title="Visual Studio Code" class="skill-icon">
 
                         <img
                             src="https://cdn.simpleicons.org/pycharm/5E3023"
@@ -210,7 +228,7 @@
 
                 </div>
 
-                <div class="panel-footer">
+                <div class="panel-footer" data-i18n="aboutFooter">
                     Um pouco sobre mim ♡
                 </div>
 
@@ -221,13 +239,13 @@
             <section id="projetos" class="panel">
 
                 <div class="panel-heading">
-                    <span>✧ MEUS PROJETOS ✧</span>
+                    <span data-i18n="projectsHeading">✧ MEUS PROJETOS ✧</span>
                     <span class="panel-decoration">★</span>
                 </div>
 
                 <div class="panel-content">
 
-                    <h2>Meus projetos</h2>
+                    <h2 data-i18n="projectsTitle">Meus projetos</h2>
 
                     <div class="decoration">
                         ──── ୨୧ ────
@@ -236,6 +254,7 @@
                     <img
                         src="https://giffiles.alphacoders.com/171/171287.gif"
                         alt="Animação de Serial Experiments Lain"
+                        data-i18n-alt="lainAlt"
                         class="lain-gifs"
                     >
 
@@ -243,7 +262,7 @@
 
                         <h3>SHIORI Notes</h3>
 
-                        <p>
+                        <p data-i18n="projectDescription">
                             Um catálogo pessoal de animes e mangás
                             desenvolvido com HTML, CSS e JavaScript.
                             O projeto reúne recursos de organização,
@@ -257,6 +276,7 @@
                                 href="https://amandaolivip.github.io/shiori-notes/"
                                 target="_blank"
                                 rel="noopener noreferrer"
+                                data-i18n="projectLink"
                             >
                                 Acessar projeto ↗
                             </a>
@@ -265,6 +285,7 @@
                                 href="https://github.com/amandaolivip/shiori-notes"
                                 target="_blank"
                                 rel="noopener noreferrer"
+                                data-i18n="githubCodeLink"
                             >
                                 Ver código no GitHub ↗
                             </a>
@@ -275,7 +296,7 @@
 
                 </div>
 
-                <div class="panel-footer">
+                <div class="panel-footer" data-i18n="projectsFooter">
                     Feito com curiosidade e ♡
                 </div>
 
@@ -286,13 +307,13 @@
             <section id="contato" class="panel">
 
                 <div class="panel-heading">
-                    <span>✧ CONTATO ✧</span>
+                    <span data-i18n="contactHeading">✧ CONTATO ✧</span>
                     <span class="panel-decoration">♡</span>
                 </div>
 
                 <div class="panel-content">
 
-                    <h2>Entre em contato</h2>
+                    <h2 data-i18n="contactTitle">Entre em contato</h2>
 
                     <div class="decoration">
                         ──── ୨୧ ────
@@ -301,53 +322,57 @@
                     <img
                         src="https://giffiles.alphacoders.com/171/171342.gif"
                         alt="Animação de Serial Experiments Lain"
+                        data-i18n-alt="lainAlt"
                         class="lain-gifs"
                     >
 
-                    <p>
+                    <p data-i18n="contactDescription">
                         Oi! Deseja falar comigo? Você pode enviar
                         uma mensagem através do formulário abaixo.
                     </p>
 
                     <form id="form-contato">
 
-                        <label for="nome">Nome:</label>
+                        <label for="nome" data-i18n="nameLabel">Nome:</label>
 
                         <input
                             type="text"
                             id="nome"
                             name="nome"
                             placeholder="Seu nome"
+                            data-i18n-placeholder="namePlaceholder"
                             required
                         >
 
-                        <label for="email">E-mail:</label>
+                        <label for="email" data-i18n="emailLabel">E-mail:</label>
 
                         <input
                             type="email"
                             id="email"
                             name="email"
                             placeholder="Seu e-mail"
+                            data-i18n-placeholder="emailPlaceholder"
                             required
                         >
 
-                        <label for="mensagem">Mensagem:</label>
+                        <label for="mensagem" data-i18n="messageLabel">Mensagem:</label>
 
                         <textarea
                             id="mensagem"
                             name="mensagem"
                             rows="5"
                             placeholder="Escreva sua mensagem..."
+                            data-i18n-placeholder="messagePlaceholder"
                             required
                         ></textarea>
 
                         <button type="submit" id="btn-enviar">
 
-                            <span id="btn-text">
+                            <span id="btn-text" data-i18n="sendButton">
                                 Enviar mensagem ♡
                             </span>
 
-                            <span id="btn-loading" style="display: none;">
+                            <span id="btn-loading" style="display: none;" data-i18n="loadingButton">
                                 Enviando...
                             </span>
 
@@ -357,7 +382,7 @@
 
                 </div>
 
-                <div class="panel-footer">
+                <div class="panel-footer" data-i18n="contactFooter">
                     Sinta-se à vontade para mandar um oi! ♡
                 </div>
 
@@ -369,11 +394,10 @@
         <!-- SIDEBAR -->
         <aside class="sidebar">
 
-
             <!-- PERFIL -->
             <div class="sidebar-box">
 
-                <div class="sidebar-heading">
+                <div class="sidebar-heading" data-i18n="profileHeading">
                     Meu perfil
                 </div>
 
@@ -388,16 +412,16 @@
                     <h3>Amanda Oliveira</h3>
 
                     <p>
-                        Estudante de ADS
+                        <span data-i18n="profileCourse">Estudante de ADS</span>
                         <br>
-                        Fortaleza, Brasil
+                        <span data-i18n="profileLocation">Fortaleza, Brasil</span>
                     </p>
 
                     <div class="sidebar-decoration">
                         ───── ♡ ─────
                     </div>
 
-                    <p class="profile-description">
+                    <p class="profile-description" data-i18n="profileDescription">
                         Explorando tecnologia, cultura e outras
                         coisas interessantes.
                     </p>
@@ -410,28 +434,34 @@
             <!-- STATUS -->
             <div class="sidebar-box">
 
-                <div class="sidebar-heading">
+                <div class="sidebar-heading" data-i18n="currentlyHeading">
                     Atualmente
                 </div>
 
                 <div class="sidebar-content">
 
                     <p>
-                        <strong>Estudando:</strong>
+                        <strong data-i18n="studyingLabel">Estudando:</strong>
                         <br>
-                        Análise e Desenvolvimento de Sistemas
-                    </p> 
-
-                    <p>
-                        <strong>Aprendendo:</strong>
-                        <br>
-                        JavaScript, Python, IoT e IA
+                        <span data-i18n="studyingValue">
+                            Análise e Desenvolvimento de Sistemas
+                        </span>
                     </p>
 
                     <p>
-                        <strong>Interesses:</strong>
+                        <strong data-i18n="learningLabel">Aprendendo:</strong>
                         <br>
-                        Música, anime e tecnologia
+                        <span data-i18n="learningValue">
+                            JavaScript, Python, IoT e IA
+                        </span>
+                    </p>
+
+                    <p>
+                        <strong data-i18n="interestsLabel">Interesses:</strong>
+                        <br>
+                        <span data-i18n="interestsValue">
+                            Música, anime e tecnologia
+                        </span>
                     </p>
 
                 </div>
@@ -442,17 +472,17 @@
             <!-- INTERESSES -->
             <div class="sidebar-box">
 
-                <div class="sidebar-heading">
+                <div class="sidebar-heading" data-i18n="myInterestsHeading">
                     Meus Interesses
                 </div>
 
                 <div class="sidebar-content">
 
                     <ul class="interest-list">
-                        <li>♪ Música</li>
-                        <li>✿ Anime & Mangá</li>
-                        <li>✧ Tecnologia</li>
-                        <li>⌕ História & Cultura</li>
+                        <li data-i18n="interestMusic">♪ Música</li>
+                        <li data-i18n="interestAnime">✿ Anime & Mangá</li>
+                        <li data-i18n="interestTechnology">✧ Tecnologia</li>
+                        <li data-i18n="interestHistory">⌕ História & Cultura</li>
                     </ul>
 
                 </div>
@@ -463,7 +493,7 @@
             <!-- REDES SOCIAIS -->
             <div class="sidebar-box">
 
-                <div class="sidebar-heading">
+                <div class="sidebar-heading" data-i18n="connectHeading">
                     Conecte-se
                 </div>
 
@@ -493,7 +523,7 @@
             <!-- DECORAÇÃO -->
             <div class="sidebar-decoration-box">
 
-                <p>♡ OBRIGADA PELA VISITA ♡</p>
+                <p data-i18n="visitThanks">♡ OBRIGADA PELA VISITA ♡</p>
 
                 <img
                     src="https://static.zerochan.net/Iwakura.Lain.full.485377.jpg"
@@ -501,7 +531,7 @@
                     class="sidebar-gif"
                 >
 
-                <p class="small-decoration">
+                <p class="small-decoration" data-i18n="wiredText">
                     Bem-vindo à Wired...
                 </p>
 
@@ -515,16 +545,15 @@
     <!-- RODAPÉ -->
     <footer class="site-footer">
 
-        <p>
-            &copy; 2026 Amanda Oliveira.
-            Feito com ♡
+        <p data-i18n="copyright">
+            &copy; 2026 Amanda Oliveira. Feito com ♡
         </p>
 
-        <p class="footer-decoration">
+        <p class="footer-decoration" data-i18n="footerDecoration">
             ✧ ─── MELHOR VISUALIZADO COM CURIOSIDADE ─── ✧
         </p>
 
-        <a href="#inicio" class="back-to-top">
+        <a href="#inicio" class="back-to-top" data-i18n="backToTop">
             Voltar para o início ↑
         </a>
 
@@ -536,4 +565,5 @@
 
 </body>
 </html>
+
 
