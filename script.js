@@ -1,4 +1,3 @@
-
 emailjs.init({ publicKey: "2xS5TAk7YVWNZ_4u-" });
 
 const form = document.getElementById("form-contato");
